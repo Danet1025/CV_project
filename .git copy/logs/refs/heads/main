@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 5d126c5b4d3deb1d77fd04bf71580b715a3297f8 Danet <yoemdanet@gmail.com> 1769501659 +0700	commit (initial): Initial commit of CV project
+5d126c5b4d3deb1d77fd04bf71580b715a3297f8 5d126c5b4d3deb1d77fd04bf71580b715a3297f8 Danet <yoemdanet@gmail.com> 1769501778 +0700	Branch: renamed refs/heads/master to refs/heads/main
+5d126c5b4d3deb1d77fd04bf71580b715a3297f8 998b75a36c1c4368f0fcdc01f127372212a43c5e Danet <yoemdanet@gmail.com> 1769503278 +0700	commit: update_cv
+998b75a36c1c4368f0fcdc01f127372212a43c5e 33a801b718a30c4a4597c8f6aca553b6983e79dc Danet <yoemdanet@gmail.com> 1769503302 +0700	pull --tags origin main: Merge made by the 'ort' strategy.
